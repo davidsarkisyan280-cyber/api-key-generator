@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>API Key Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">API<span>Key</span></div>
+    <span class="status">KEY GENERATOR</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="tag">RANDOM KEY GENERATOR</div>
+      <h1>API Key<br><span>Generator</span></h1>
+      <p>Генерируй случайные API-подобные ключи разных форматов.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Настройки генерации</h2>
+
+      <label for="amount">Количество наборов</label>
+      <select id="amount">
+        <option value="1">1 набор</option>
+        <option value="5" selected>5 наборов</option>
+        <option value="10">10 наборов</option>
+        <option value="20">20 наборов</option>
+        <option value="50">50 наборов</option>
+      </select>
+
+      <button id="generate" class="primary">Сгенерировать все типы</button>
+
+      <div class="result-header">
+        <h2>Результаты</h2>
+        <button id="copyAll" class="secondary">Копировать все</button>
+      </div>
+
+      <div id="results">
+        <div class="empty">Здесь появятся сгенерированные ключи.</div>
+      </div>
+
+      <button id="clear" class="clear">Очистить результаты</button>
+    </section>
+
+    <footer>
+      API Key Generator · GitHub Pages<br>
+      Все ключи случайные и демонстрационные.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
